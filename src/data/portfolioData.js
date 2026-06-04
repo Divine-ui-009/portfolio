@@ -8,118 +8,106 @@ export const navLinks = [
 
 export const skillCategories = [
   {
-    title: 'Frontend',
-    icon: '🎨',
-    skills: ['React', 'JavaScript', 'HTML5', 'CSS3', 'Tailwind CSS', 'UI/UX Design'],
+    title: 'Frontend Development',
+    icon: 'Layout',
+    description: 'Creating responsive, responsive interface designs.',
+    skills: ['React.js', 'JavaScript (ES6+)', 'HTML5 & CSS3', 'Tailwind CSS', 'Bootstrap', 'Responsive Web Design'],
   },
   {
-    title: 'Backend',
-    icon: '⚙️',
-    skills: ['Node.js', 'Express.js', 'REST APIs', 'Java', 'Authentication', 'SQL'],
+    title: 'Backend & APIs',
+    icon: 'Cpu',
+    description: 'Designing scalable business logic and database layers.',
+    skills: ['Spring Boot (Java)', 'Node.js', 'Express.js', 'Laravel (PHP)', 'REST APIs', 'JWT & OAuth Security'],
   },
   {
     title: 'Embedded Systems',
-    icon: '💡',
-    skills: ['C', 'C++', 'Arduino', 'Microcontrollers', 'Firmware', 'Sensors'],
+    icon: 'Radio',
+    description: 'Programming hardware and microcontrollers.',
+    skills: ['C / C++', 'Arduino', 'Microcontrollers', 'Firmware Development', 'Sensors & Actuators', 'I2C / SPI Protocols'],
   },
   {
-    title: 'Modeling & Tools',
-    icon: '🛠️',
-    skills: ['Figma', 'Blender', 'CAD Sketching', 'Git', 'VS Code', 'GitHub'],
+    title: 'Database & Tools',
+    icon: 'Database',
+    description: 'Managing structures, versioning, and modeling tools.',
+    skills: ['MongoDB', 'SQL / PostgreSQL', 'Git & GitHub', 'Figma (UI/UX)', 'Blender (3D Modeling)', 'CAD Sketching'],
   },
 ]
 
 export const projects = [
   {
-    id: 'atlas-analytics',
-    title: 'Atlas Analytics',
-    tagline: 'Product analytics platform for SaaS teams',
-    image:
-      'https://images.unsplash.com/photo-1551281044-8b1f3c0c1f17?auto=format&fit=crop&w=1200&q=80',
-    problem:
-      'Growth teams struggled to identify retention bottlenecks quickly across fragmented event dashboards.',
-    solution:
-      'Built a unified analytics workspace with cohort exploration, funnel analysis, and alerting to reduce time-to-insight.',
+    id: 'aerolib-system',
+    title: 'AeroLib System',
+    tagline: 'High-concurrency library inventory and reservation engine',
+    image: 'https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1200&q=80',
+    problem: 'Manual tracking of book borrow timelines led to inventory mismatching, late returns, and slow search operations.',
+    solution: 'Designed and built a full-stack library management system featuring a responsive React frontend and a robust Spring Boot backend with MongoDB to store data dynamically.',
     features: [
-      'Realtime dashboards with event stream ingestion',
-      'Custom cohort filters and conversion funnels',
-      'Automated anomaly alerts in Slack and email',
+      'Secure JWT authentication with role-based dashboard access',
+      'Real-time book availability checks and concurrent reservations',
+      'Automated email notifications for upcoming return deadlines',
+      'Advanced search indexing by title, author, and genre tags'
     ],
-    challenges:
-      'Designed a low-latency query experience while preserving cost efficiency for high-cardinality event data.',
-    learnings:
-      'Learned to balance UX polish with backend scalability through query caching and progressive loading.',
-    technologies: ['React', 'Node.js', 'PostgreSQL', 'Tailwind', 'Framer Motion'],
-    liveUrl: 'https://example.com',
-    githubUrl: 'https://github.com',
+    challenges: 'Preventing race conditions when multiple users tried to reserve the same physical book copy simultaneously, and designing a lightweight caching strategy.',
+    learnings: 'Refined my knowledge of multi-tier REST API development, database indexes, and state synchronization between parent-child components in React.',
+    technologies: ['React.js', 'Spring Boot', 'MongoDB', 'Tailwind CSS', 'Java'],
+    liveUrl: 'https://github.com/Divine-ui-009',
+    githubUrl: 'https://github.com/Divine-ui-009',
   },
   {
-    id: 'relay-commerce',
-    title: 'Relay Commerce',
-    tagline: 'Headless commerce experience with smart checkout',
-    image:
-      'https://images.unsplash.com/photo-1556745757-8d76bdb6984b?auto=format&fit=crop&w=1200&q=80',
-    problem:
-      'The legacy storefront had slow page loads and a high checkout drop-off rate on mobile.',
-    solution:
-      'Developed a high-performance headless frontend with streamlined checkout and trust-building UX patterns.',
+    id: 'edupulse-sms',
+    title: 'EduPulse SMS',
+    tagline: 'Role-based student administration and attendance portal',
+    image: 'https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&fit=crop&w=1200&q=80',
+    problem: 'Excel spreadsheets and physical registers made grading and attendance reporting highly error-prone and time-consuming.',
+    solution: 'Developed a school management system in Laravel using MVC patterns to separate student registration, attendance tracking, and grading.',
     features: [
-      'Optimized cart with inline shipping and tax estimate',
-      'Mobile-first checkout with address autocomplete',
-      'CMS-driven product and campaign landing pages',
+      'Multi-portal support (Administrator, Teacher, Student, Parent dashboards)',
+      'Digital attendance registry with instant parent-facing absent indicators',
+      'Flexible grade book module supporting weighted academic averages',
+      'Dynamic PDF transcript exporter and automated report generator'
     ],
-    challenges:
-      'Maintained accessibility and conversion quality while introducing heavy visual merchandising modules.',
-    learnings:
-      'Refined component architecture for composable product sections and improved Lighthouse performance practices.',
-    technologies: ['React', 'Express', 'MongoDB', 'Tailwind', 'Stripe API'],
-    liveUrl: 'https://example.com',
-    githubUrl: 'https://github.com',
+    challenges: 'Structuring a robust permission-based Access Control List (ACL) to restrict grades modification only to authorized teachers.',
+    learnings: 'Mastered Laravel Eloquent relationships, schema migrations, template inheritance, and secure sessions management.',
+    technologies: ['Laravel', 'PHP', 'Tailwind CSS', 'SQL', 'Bootstrap'],
+    liveUrl: 'https://github.com/Divine-ui-009',
+    githubUrl: 'https://github.com/Divine-ui-009',
   },
   {
-    id: 'pulse-collab',
-    title: 'Pulse Collab',
-    tagline: 'Collaborative planning tool for distributed teams',
-    image:
-      'https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=80',
-    problem:
-      'Remote teams lacked a focused, async-first workspace for sprint alignment and execution visibility.',
-    solution:
-      'Designed and built a collaborative planning app with timelines, ownership clarity, and team health indicators.',
+    id: 'smartgrid-embedded',
+    title: 'SmartGrid Embedded Monitor',
+    tagline: 'Microcontroller power-grid monitor with active safety relays',
+    image: 'https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&w=1200&q=80',
+    problem: 'Appliances are highly vulnerable to sudden voltage fluctuations and surges, which can cause permanent circuit damage.',
+    solution: 'Engineered an Arduino-based monitoring device programmed in C++ that measures voltage spikes and disconnects loads dynamically via safety relays.',
     features: [
-      'Drag-and-drop sprint board with timeline sync',
-      'Role-based access and collaborative comments',
-      'Project health scoring and risk highlighting',
+      'Active hardware sensors measuring current draw and voltage levels',
+      'I2C LCD output panel printing operational status and alert warnings',
+      'Dynamic relay isolation switching within milliseconds of surge trigger',
+      'Non-volatile EEPROM memory logging the last 10 electrical events'
     ],
-    challenges:
-      'Synchronizing shared state in collaborative views without causing interaction lag.',
-    learnings:
-      'Applied optimistic UI and reusable state patterns to improve reliability and perceived responsiveness.',
-    technologies: ['React', 'Node.js', 'WebSockets', 'Tailwind', 'Docker'],
-    liveUrl: 'https://example.com',
-    githubUrl: 'https://github.com',
+    challenges: 'Optimizing the loop runtime and utilizing interrupts to handle immediate analog voltage drops without blocking standard sensor prints.',
+    learnings: 'Gained hands-on experience in low-level memory allocation, hardware breadboarding, circuit isolation, and working with microcontrollers.',
+    technologies: ['C / C++', 'Arduino', 'Sensors', 'Relay Circuits', 'Hardware Prototyping'],
+    liveUrl: 'https://github.com/Divine-ui-009',
+    githubUrl: 'https://github.com/Divine-ui-009',
   },
   {
-    id: 'nova-finance',
-    title: 'Nova Finance',
-    tagline: 'Personal finance dashboard with predictive insights',
-    image:
-      'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80',
-    problem:
-      'Users needed a simple way to track spending behavior and forecast cash flow with actionable guidance.',
-    solution:
-      'Crafted an intuitive dashboard that surfaces trends, budgeting insights, and custom goal tracking.',
+    id: 'nexus-gui-suite',
+    title: 'Nexus Administrative GUI',
+    tagline: 'Cross-platform desktop administrative tool for resource coordination',
+    image: 'https://images.unsplash.com/photo-1547082299-de196ea013d6?auto=format&fit=crop&w=1200&q=80',
+    problem: 'Managing server configuration files and hardware stats manually across terminal nodes slowed administrative tasks.',
+    solution: 'Designed and deployed a native Java desktop application using JavaFX to provide a unified portal for systems management.',
     features: [
-      'Budgeting planner with trend-based forecasting',
-      'Category insights and monthly spending digest',
-      'Goal tracking with milestone notifications',
+      'Real-time system load graphs and memory tracking dashboards',
+      'Interactive configuration editor with automated backups on save',
+      'Secure SSH/FTP communication library for remote command execution',
+      'Clean interface layouts adapting beautifully to varying resolutions'
     ],
-    challenges:
-      'Simplifying dense financial data into visuals that remain trustworthy and easy to understand.',
-    learnings:
-      'Strengthened data storytelling skills and visual hierarchy decisions for complex interfaces.',
-    technologies: ['React', 'Express', 'PostgreSQL', 'Charting', 'Framer Motion'],
-    liveUrl: 'https://example.com',
-    githubUrl: 'https://github.com',
+    challenges: 'Structuring background worker threads to keep the JavaFX UI responsive while performing heavy disk reads/writes and remote calls.',
+    learnings: 'Strengthened concurrent programming skills in Java, event-driven architecture, and packaging native desktop clients.',
+    technologies: ['Java', 'JavaFX', 'CSS', 'Systems API', 'Git'],
+    liveUrl: 'https://github.com/Divine-ui-009',
+    githubUrl: 'https://github.com/Divine-ui-009',
   },
 ]
